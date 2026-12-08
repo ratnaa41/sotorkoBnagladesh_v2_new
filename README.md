@@ -42,3 +42,9 @@ pip install -r requirements.txt
 
 uvicorn main:app --reload
 
+
+The local development environment uses the following addresses:
+● Frontend: http://localhost:5173
+● Backend API: http://127.0.0.1:8000
+● API Documentation: http://127.0.0.1:8000/docs
+
