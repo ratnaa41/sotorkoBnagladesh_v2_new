@@ -26,6 +26,12 @@ SE 331 Software Engineering Design Capstone Project — Road Accident Risk \& Ne
 
 \## How to Run
 
+\### Frontend
+
+```bash
+
+cd frontend
+npm run dev
 
 
 \### Backend
@@ -33,13 +39,9 @@ SE 331 Software Engineering Design Capstone Project — Road Accident Risk \& Ne
 ```bash
 
 cd backend
-
 python -m venv venv
-
 venv\\Scripts\\Activate.ps1
-
 pip install -r requirements.txt
-
 uvicorn main:app --reload
 
 
