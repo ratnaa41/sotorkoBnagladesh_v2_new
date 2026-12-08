@@ -14,18 +14,6 @@ SE 331 Software Engineering Design Capstone Project — Road Accident Risk \& Ne
 
 
 
-\## Features Implemented (Phase 1)
-
-\- \*\*FR-01\*\*: Guest public district-level risk map
-
-\- \*\*FR-02\*\*: User registration with preferred district
-
-\- \*\*FR-03\*\*: Password hashing with bcrypt, unique email enforcement
-
-\- \*\*FR-04\*\*: Login with JWT access token
-
-
-
 \## Tech Stack
 
 \- Frontend: React + Vite, Leaflet
